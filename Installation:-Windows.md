@@ -41,3 +41,5 @@ We suggest using the VS Code C/C++ plugin since it is an easy(ish) workflow.
 2. Make sure to use `amd64` build tools (and not any variation of `x86`)
 3. On the status bar: Change the build type to `Release`
 4. On the status bar: Press the `build` button
+5. TEMP HOTFIX: Copy all files from `third-party/LightEngine3/bin/Release` to `bin/Release`
+6. Run: `.\bin\pkg-resources resources .\bin\Release`
