@@ -25,6 +25,7 @@
 * Run: `vcpkg install cgal:x64-windows`
 * Run: `vcpkg install boost:x64-windows`
 * Run: `vcpkg install nlohmann-json:x64-windows`
+* Run: `vcpkg install cxxopts:x64-windows`
 
 ## Install
 
