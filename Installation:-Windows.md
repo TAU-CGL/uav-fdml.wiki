@@ -27,8 +27,17 @@
 * Run: `vcpkg install nlohmann-json:x64-windows`
 * Run: `vcpkg install cxxopts:x64-windows`
 
-## Install
+## Clone Repository
 
 1. Run: `git clone https://github.com/TAU-CGL/uav-fdml.git` and then `cd uav-fdml`
 2. Run: `git submodule init`
 3. Run: `git submodule update --init --recursive --remote`
+
+## Compile
+
+We suggest using the VS Code C/C++ plugin since it is an easy(ish) workflow.
+
+1. Open the repository in Visual Studio Code
+2. Make sure to use `amd64` build tools (and not any variation of `x86`)
+3. On the status bar: Change the build type to `Release`
+4. On the status bar: Press the `build` button
