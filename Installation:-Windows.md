@@ -46,4 +46,4 @@ We suggest using the VS Code C/C++ plugin since it is an easy(ish) workflow.
 
 ## Running
 
-See Running the Visualization wiki page.
+See [Running the Visualization](https://github.com/TAU-CGL/uav-fdml/wiki/Running-the-Visualization) wiki page.
