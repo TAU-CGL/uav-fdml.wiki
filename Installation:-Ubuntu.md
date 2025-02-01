@@ -3,7 +3,6 @@
 ## Prerequisites
 
 * `gcc`
-* homebrew [https://brew.sh/](https://brew.sh/)
 * CMake
 * Visual Studio Code, with the C/C++ extension
 
