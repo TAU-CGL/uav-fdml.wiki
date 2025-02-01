@@ -1,3 +1,5 @@
+![Screenshot](https://raw.githubusercontent.com/TAU-CGL/uav-fdml/refs/heads/main/figures/images/simulation/screenshot.png)
+
 ## Running the executable
 To use the UAV-FDML visualization, run the `visualization` executable. Running without any arguments disables online demonstration mode.
 
@@ -34,3 +36,44 @@ To control the camera, keep pressing the _left_ mouse button on the 3D viewport,
 ## Visualization sidebar
 
 The left sidebar contains all properties for controlling the simulation.
+
+### Environment Panel
+
+Select the environment you want to visualize, then press on `Load`.
+The environments in the dropdown are all `*.obj` and `*.ply` files that were located in the `resources/fdml/scans` directory (recursive) when packaging the `*.dat` archive.
+
+### Drone Panel
+
+Use the `xyzr` sliders to control the drone's placement in the visualization (when available). Press on `Random` to sample a random pose in the environment. This pose may not be valid, as it is sampled uniformly in the bounding box.
+
+You may choose the toggle between an offline and online demonstrations, as described in the paper.
+
+You may choose either `Crazyflie` ToF crown (looking forward, backward, left, right and down), or an `Elaborate Crown`, looking at 16 different directions, aimed 45 degrees downward.
+
+### Experiment Panel
+
+You may choose `epsilon` that is a distance measurement error bound, as described in the paper. You may also choose whether you want to clean the voxel cloud result by clustering near voxels.
+
+Press `Clear Trajectories` to clear the screen, if necessary.
+
+### Offline Trajectory Panel
+
+![Screenshot of offline panel](https://github.com/TAU-CGL/uav-fdml/blob/main/figures/images/simulation/screenshot_offline.png?raw=true)
+
+Select an available trajectory, then press `Load Trajectory`. The available trajectories are all `*.json` files located in the `resources/fdml/trajectories` directory.
+
+After loading a trajectory, you can use the playback buttons to play the pre-recorded trajectory. Use the speed slider to change playback speed. Note that depending on `epsilon` choice, actual playback speed may be slower.
+
+### Online Demonstration Panel
+
+![Screenshot of online panel](https://github.com/TAU-CGL/uav-fdml/blob/main/figures/images/simulation/screenshot_online.png?raw=true)
+
+Press either `Start` or `Stop` to connect or disconnect (respectively) from the remote server.
+
+### Graphics Settings
+
+Various graphics settings that affect the 3D viewport.
+
+* Face culling - enable to cull faces (when environment is a triangle soup).
+* FOV - set the camera's field of view.
+* Point Size and opacity - affects the rendered size and opacity of point clouds.
